@@ -3,13 +3,15 @@ from google import genai
 from google.genai import types
 from dotenv import load_dotenv
 
-# On charge les variables d'environnement
 load_dotenv()
 
 client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
 
 def generate_summary(articles: list) -> str | None:
+  """
+  Cette fonction génère un résumés grace à l'IA de Google.
+  """
   full_text_input = "\n\n---\n\n".join(articles)
   system_instruction = """
     Tu es un assistant spécialisé en veille technologique pour des développeurs et créateurs de contenu tech.
