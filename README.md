@@ -12,9 +12,9 @@ Ce système a été créé pour éviter de passer du temps à parcourir plusieur
 
 Chaque exécution du programme :
 
-1. Récupère des articles depuis un flux RSS technologique (en occurence celui de [DEV.TO](https://dev.to/)),
-2. Nettoie leur contenu,
-3. Génère un résumé à l'aide de l'API Gemini,
+1. Récupère des articles depuis un flux RSS d'un article de blog.
+2. Nettoie leur contenu.
+3. Génère un résumé à l'aide de l'API Gemini.
 4. Envoie ce résumé dans un salon Discord via un webhook.
 
 Si le résumé est trop long, il peut être envoyé en plusieurs messages pour rester lisible.
@@ -69,6 +69,7 @@ pip install -r requirements.txt
 ```env
 GEMINI_API_KEY=votre_cle_api_gemini
 DISCORD_WEBHOOK_URL=votre_url_webhook_discord
+FEED_URL=lien_du_flux_rss
 ```
 
 ## Lancement

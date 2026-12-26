@@ -1,9 +1,12 @@
+import os
 import feedparser
 from utils import clean_description
 
+feed_url = os.getenv("FEED_URL")
+
 
 def read_feed_rss() -> list:
-  feed = feedparser.parse("https://dev.to/feed/")
+  feed = feedparser.parse(feed_url)
 
   articles_to_send = []
 
